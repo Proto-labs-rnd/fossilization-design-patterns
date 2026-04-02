@@ -1,0 +1,6 @@
+snapshot_interval: 5
+fossil_directory: .fossils
+pattern_defaults:
+  primary: death_bloom
+  periodic: amber
+  state_change: exoskeleton
